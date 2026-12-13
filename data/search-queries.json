@@ -1,0 +1,7 @@
+[
+  { "q": "notebook", "category": "Computers", "minPrice": 100, "maxPrice": 5000, "limit": 10 },
+  { "q": "pro", "category": "Computers", "minPrice": 50, "maxPrice": 3000, "limit": 10 },
+  { "q": "phone", "minPrice": 100, "maxPrice": 4000, "limit": 10 },
+  { "q": "mouse", "minPrice": 10, "maxPrice": 500, "limit": 10 },
+  { "q": "desk", "minPrice": 50, "maxPrice": 2000, "limit": 10 }
+]
