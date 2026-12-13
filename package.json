@@ -7,8 +7,8 @@
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
     "test": "jest --runInBand",
-    "test:perf:report": "cross-env K6_WEB_DASHBOARD=true K6_WEB_DASHBOARD_EXPORT=dashboard-report.html k6 run main.js",
-    "test:perf": "k6 run main.js"
+    "test:perf:report": "cross-env K6_WEB_DASHBOARD=true K6_WEB_DASHBOARD_EXPORT=dashboard-report.html k6 run performance.test.js",
+    "test:perf": "k6 run performance.test.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",

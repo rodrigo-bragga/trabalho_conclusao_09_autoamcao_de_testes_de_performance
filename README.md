@@ -16,6 +16,8 @@ npm install
 npm start
 ```
 ### 3. Rodar os testes de performace
+O código dos testes de performance encontra-se na raiz do projeto com o nome de *performance.test.js*.
+
 Para rodar os testes **sem gerar** o arquivo de relatório utilize o comando abaixo:
 
 ```bash
