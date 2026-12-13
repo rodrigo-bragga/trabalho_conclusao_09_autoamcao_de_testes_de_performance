@@ -1,6 +1,6 @@
-# Desafio de Testes de Performance com K6 — E-commerce Lab API
+# Trabalho Final PGATS-2026 - 09 - Automação de Testes de Performance
 
-Projeto de testes de performance implementado em **k6** contra a API local `ecommerce_performance_lab_api`.
+Projeto de testes de performance implementado em **k6** com a API local `ecommerce_performance_lab_api`.
 
 ## Como Executar o Projeto e os Testes de Performance
 
